@@ -66,6 +66,6 @@ Added:<br/>
 |<br/>
 - I used AI for several things listed below (AI DISCLOSURE):<br/>
 1: I used it to create renders to help me with a visualization for how things should be placed.<br/>
-2: Helped with solving coding issues with errors and incorrect placements of css tags, etc.<br/>
+2: Helped with solving coding issues with errors and incorrect placements of css tags, html, and JaveScript.<br/>
 3: Assisted in my Java Script coding as i'm not super proficient in Jave Script.<br/>
 <p>12/13/2026</p>
