@@ -1,37 +1,42 @@
 const themeSwitch = document.querySelector(".themeswitch");
 const page = document.documentElement;
+const header = document.querySelector("header");
+
+function updateHeader() {
+    header.classList.toggle("scrolled", window.scrollY > 10);
+}
+
+function headerHeight() {
+    document.documentElement.style.scrollPaddingTop = header.offsetHeight + "px";
+}
+
+headerHeight();
+updateHeader();
+
+window.addEventListener("scroll", updateHeader);
+window.addEventListener("resize", headerHeight);    
 
 function setTheme(theme) {
     page.dataset.theme = theme;
     themeSwitch.setAttribute("aria-checked", String(theme === "dark"));
 }
 
-let startingTheme = "dark";
-try {
-    if (localStorage.getItem("portfolio-theme") === "light") {
-        startingTheme = "light";
-    }
-} catch {
-    // The switch still works when browser storage is unavailable.
-}
-setTheme(startingTheme);
+setTheme("dark");
 
 themeSwitch.addEventListener("click", function () {
-    const theme = page.dataset.theme === "dark" ? "light" : "dark";
-    setTheme(theme);
-    try {
-        localStorage.setItem("portfolio-theme", theme);
-    } catch {
-        // Keep this choice for the current page.
+    if (page.dataset.theme === "dark") {
+        setTheme("light");
+    } else {
+        setTheme("dark");
     }
 });
 
-if (window.anime && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+if (window.anime) {
     const projects = document.querySelector(".projectsgrid");
     const observer = new IntersectionObserver(function (entries) {
         if (entries[0].isIntersecting) {
             window.anime({
-                targets: ".projectsgrid > span",
+                targets: ".projectsgrid > article",
                 translateY: [12, 0],
                 opacity: [0.65, 1],
                 duration: 400,

@@ -51,3 +51,21 @@ Switched the button to the left because of the Netlify logo.
 
 AI Disclosure: I used ChatGPT to help build the color palettes, help with writing the theme switcher. ChatGPT also provided a file showing the exact lines that need fixing or adding to my HTML.
 <p>11/12/2026</p>
+<br/>
+<h1>Final Project</h1>
+<hr/>
+Added:
+- Adjusted a lot of the layout
+- Added a floating header that moves when you scroll.
+- Added drop downs for information related text.
+- Added images to bring the website to life. 
+- Kept the Light and Dark mode for the sake of meeting the requirements. Was going to delete it- It doesn't fit the style of my site.
+- Optimized everything to fit together. Made sure mobile optimization looked as good as the desktop version.
+- Added some more portfolio related content to make sure it looks like an actual portfolio. 
+- Incorporated the progress of creating this website as a section within the site.
+|
+- I used AI for several things listed below (AI DISCLOSURE):
+1: I used it to create renders to help me with a visualization for how things should be placed.
+2: Helped with solving coding issues with errors and incorrect placements of css tags, etc.
+3: Assisted in my Java Script coding as i'm not super proficient in Jave Script.
+<p>12/13/2026</p>

@@ -1,75 +1,32 @@
-/* Light palette */
-:root {
-    color-scheme: light;
-    --background: #f4f1ec;
-    --surface: #e8dfd6;
-    --footer: #e8dfd6;
-    --heading: #23201f;
-    --text: #38312d;
-    --link: #66452f;
-    --button: #66452f;
-    --button-text: #ffffff;
-}
-
-/* Dark palette */
-:root[data-theme="dark"] {
-    color-scheme: dark;
-    --background: #23201f;
-    --surface: #1a1817;
-    --footer: #131211;
-    --heading: #f4f1ec;
-    --text: #ffffff;
-    --link: #ffffff;
-    --button: #c69a78;
-    --button-text: #23201f;
-}
-
 body {
-    background-color: var(--background);
-    color: var(--text);
-}
-
-nav, .projectsgrid span {
-    background-color: var(--surface);
-}
-
-footer {
-    background-color: var(--footer);
-    padding-bottom: max(5%, 5rem);
+    background-color: #23201f;
+    color: #bfb7af;
 }
 
 h1, h2, h3 {
-    color: var(--heading);
+    color: #f4f1ec;
 }
 
-a, a:visited, .nav.links {
-    color: var(--link);
-}
-
-.nav.links span:hover {
-    color: var(--button);
+a, a:visited {
+    color: #ffffff;
 }
 
 .themeswitch {
-    position: fixed;
-    bottom: 1rem;
-    left: 1rem;
-    z-index: 10;
     display: flex;
     align-items: center;
     gap: 0.6rem;
     min-height: 44px;
     padding: 0.5rem 0.85rem;
-    border: 1px solid var(--button-text);
+    border: 1px solid #23201f;
     border-radius: 2rem;
-    background-color: var(--button);
-    color: var(--button-text);
+    background-color: #c69a78;
+    color: #23201f;
     font: inherit;
     cursor: pointer;
 }
 
 .themeswitch:focus-visible {
-    outline: 3px solid var(--heading);
+    outline: 3px solid #f4f1ec;
     outline-offset: 3px;
 }
 
@@ -77,7 +34,7 @@ a, a:visited, .nav.links {
     width: 32px;
     padding: 3px;
     border-radius: 16px;
-    background-color: var(--button-text);
+    background-color: #23201f;
 }
 
 .switchdot {
@@ -85,7 +42,7 @@ a, a:visited, .nav.links {
     width: 14px;
     height: 14px;
     border-radius: 50%;
-    background-color: var(--button);
+    background-color: #c69a78;
     transition: transform 180ms ease;
 }
 
@@ -93,8 +50,38 @@ a, a:visited, .nav.links {
     transform: translateX(18px);
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .switchdot {
-        transition: none;
-    }
+
+[data-theme="light"] body {
+    background-color: #f4f1ec;
+    color: #38312d;
+}
+
+[data-theme="light"] main h2,
+[data-theme="light"] h3,
+[data-theme="light"] .lead {
+    color: #23201f;
+}
+
+[data-theme="light"] #projects {
+    background-color: #e8dfd6;
+}
+
+[data-theme="light"] #business a,
+[data-theme="light"] article summary,
+[data-theme="light"] .caption {
+    color: #66452f;
+}
+
+[data-theme="light"] .themeswitch {
+    background-color: #66452f;
+    color: white;
+    border-color: white;
+}
+
+[data-theme="light"] .switchtrack {
+    background-color: white;
+}
+
+[data-theme="light"] .switchdot {
+    background-color: #66452f;
 }
